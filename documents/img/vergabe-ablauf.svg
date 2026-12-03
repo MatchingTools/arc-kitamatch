@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 545 428" width="545" height="428" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>Ablauf der Platzvergabe in Runden</title>
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<rect x="0" y="0" width="545" height="428" rx="8" fill="#ffffff"/>
+<rect x="100.0" y="16" width="300" height="52" rx="6" fill="#873AC0" stroke="#873AC0" stroke-width="2"/><text x="250" y="42.0" text-anchor="middle" dominant-baseline="central" font-size="15" fill="#ffffff"><tspan font-weight="700">Kitas machen Platzangebote</tspan></text>
+<rect x="30.0" y="104" width="440" height="90" rx="6" fill="#f7f2fb" stroke="#873AC0" stroke-width="2"/><text x="250" y="128.7" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#1f2328"><tspan font-weight="400">Auf Basis der </tspan><tspan font-weight="700">hinterlegten Elternpräferenzen</tspan></text><text x="250" y="149.0" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#1f2328"><tspan font-weight="400">wird das beste Angebot für die Eltern </tspan><tspan font-weight="700">gehalten</tspan><tspan font-weight="400">,</tspan></text><text x="250" y="169.29999999999998" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#1f2328"><tspan font-weight="400">alle übrigen Angebote werden abgelehnt.</tspan></text>
+<rect x="125.0" y="230" width="250" height="66" rx="6" fill="#fdf6ea" stroke="#d4860b" stroke-width="2"/><text x="250" y="252.85" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#1f2328"><tspan font-weight="400">Gibt es noch Kitas</tspan></text><text x="250" y="273.15" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#1f2328"><tspan font-weight="400">mit freien Plätzen?</tspan></text>
+<rect x="30.0" y="346" width="440" height="66" rx="6" fill="#f7f2fb" stroke="#873AC0" stroke-width="2"/><text x="250" y="368.85" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#1f2328"><tspan font-weight="700">Ende des Verfahrens:</tspan><tspan font-weight="400"> Die Kitas haben eine Liste</tspan></text><text x="250" y="389.15000000000003" text-anchor="middle" dominant-baseline="central" font-size="14" fill="#1f2328"><tspan font-weight="400">von Angeboten, die den Eltern unterbreitet werden.</tspan></text>
+<line x1="250" y1="69" x2="250" y2="102" stroke="#57606a" stroke-width="2" marker-end="url(#p)"/>
+<line x1="250" y1="195" x2="250" y2="228" stroke="#57606a" stroke-width="2" marker-end="url(#p)"/>
+<line x1="250" y1="297" x2="250" y2="344" stroke="#57606a" stroke-width="2" marker-end="url(#p)"/>
+<text x="260" y="321.0" dominant-baseline="central" font-size="13" font-weight="600" fill="#57606a">Nein</text>
+<polyline points="376,263.0 505,263.0 505,42.0 402,42.0" fill="none" stroke="#57606a" stroke-width="2" stroke-linejoin="miter" marker-end="url(#p)"/>
+<text x="440.0" y="252.0" text-anchor="middle" font-size="13" font-weight="600" fill="#57606a">Ja</text>
+<text x="452.5" y="31" text-anchor="middle" font-size="12" fill="#57606a">nächste Runde</text>
+</svg>
